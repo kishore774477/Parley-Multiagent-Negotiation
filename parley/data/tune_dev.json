@@ -1,0 +1,150 @@
+{
+ "dev_seed": 10000,
+ "n_scenarios": 40,
+ "rows": [
+  {
+   "min_t": 0.3,
+   "stall_turns": 20,
+   "agreement_rate": 0.483,
+   "false_deadlock_rate": 0.378,
+   "false_stalemate_rate": 0.139,
+   "no_zopa_detected_early_rate": 0.956,
+   "no_zopa_mean_rounds_to_detection": 24.517
+  },
+  {
+   "min_t": 0.3,
+   "stall_turns": 40,
+   "agreement_rate": 0.489,
+   "false_deadlock_rate": 0.511,
+   "false_stalemate_rate": 0.0,
+   "no_zopa_detected_early_rate": 0.944,
+   "no_zopa_mean_rounds_to_detection": 27.0
+  },
+  {
+   "min_t": 0.3,
+   "stall_turns": 80,
+   "agreement_rate": 0.489,
+   "false_deadlock_rate": 0.511,
+   "false_stalemate_rate": 0.0,
+   "no_zopa_detected_early_rate": 0.944,
+   "no_zopa_mean_rounds_to_detection": 27.035
+  },
+  {
+   "min_t": 0.3,
+   "stall_turns": 10000,
+   "agreement_rate": 0.489,
+   "false_deadlock_rate": 0.511,
+   "false_stalemate_rate": 0.0,
+   "no_zopa_detected_early_rate": 0.944,
+   "no_zopa_mean_rounds_to_detection": 27.035
+  },
+  {
+   "min_t": 0.5,
+   "stall_turns": 20,
+   "agreement_rate": 0.617,
+   "false_deadlock_rate": 0.211,
+   "false_stalemate_rate": 0.172,
+   "no_zopa_detected_early_rate": 0.944,
+   "no_zopa_mean_rounds_to_detection": 30.147
+  },
+  {
+   "min_t": 0.5,
+   "stall_turns": 40,
+   "agreement_rate": 0.644,
+   "false_deadlock_rate": 0.267,
+   "false_stalemate_rate": 0.089,
+   "no_zopa_detected_early_rate": 0.933,
+   "no_zopa_mean_rounds_to_detection": 35.821
+  },
+  {
+   "min_t": 0.5,
+   "stall_turns": 80,
+   "agreement_rate": 0.672,
+   "false_deadlock_rate": 0.328,
+   "false_stalemate_rate": 0.0,
+   "no_zopa_detected_early_rate": 0.933,
+   "no_zopa_mean_rounds_to_detection": 36.881
+  },
+  {
+   "min_t": 0.5,
+   "stall_turns": 10000,
+   "agreement_rate": 0.672,
+   "false_deadlock_rate": 0.328,
+   "false_stalemate_rate": 0.0,
+   "no_zopa_detected_early_rate": 0.933,
+   "no_zopa_mean_rounds_to_detection": 36.881
+  },
+  {
+   "min_t": 0.7,
+   "stall_turns": 20,
+   "agreement_rate": 0.728,
+   "false_deadlock_rate": 0.083,
+   "false_stalemate_rate": 0.189,
+   "no_zopa_detected_early_rate": 0.933,
+   "no_zopa_mean_rounds_to_detection": 33.738
+  },
+  {
+   "min_t": 0.7,
+   "stall_turns": 40,
+   "agreement_rate": 0.772,
+   "false_deadlock_rate": 0.139,
+   "false_stalemate_rate": 0.089,
+   "no_zopa_detected_early_rate": 0.911,
+   "no_zopa_mean_rounds_to_detection": 43.744
+  },
+  {
+   "min_t": 0.7,
+   "stall_turns": 80,
+   "agreement_rate": 0.839,
+   "false_deadlock_rate": 0.161,
+   "false_stalemate_rate": 0.0,
+   "no_zopa_detected_early_rate": 0.911,
+   "no_zopa_mean_rounds_to_detection": 46.726
+  },
+  {
+   "min_t": 0.7,
+   "stall_turns": 10000,
+   "agreement_rate": 0.839,
+   "false_deadlock_rate": 0.161,
+   "false_stalemate_rate": 0.0,
+   "no_zopa_detected_early_rate": 0.911,
+   "no_zopa_mean_rounds_to_detection": 46.726
+  },
+  {
+   "min_t": 0.85,
+   "stall_turns": 20,
+   "agreement_rate": 0.778,
+   "false_deadlock_rate": 0.028,
+   "false_stalemate_rate": 0.189,
+   "no_zopa_detected_early_rate": 0.922,
+   "no_zopa_mean_rounds_to_detection": 35.765
+  },
+  {
+   "min_t": 0.85,
+   "stall_turns": 40,
+   "agreement_rate": 0.861,
+   "false_deadlock_rate": 0.044,
+   "false_stalemate_rate": 0.089,
+   "no_zopa_detected_early_rate": 0.9,
+   "no_zopa_mean_rounds_to_detection": 48.92
+  },
+  {
+   "min_t": 0.85,
+   "stall_turns": 80,
+   "agreement_rate": 0.928,
+   "false_deadlock_rate": 0.061,
+   "false_stalemate_rate": 0.0,
+   "no_zopa_detected_early_rate": 0.9,
+   "no_zopa_mean_rounds_to_detection": 53.179
+  },
+  {
+   "min_t": 0.85,
+   "stall_turns": 10000,
+   "agreement_rate": 0.928,
+   "false_deadlock_rate": 0.061,
+   "false_stalemate_rate": 0.0,
+   "no_zopa_detected_early_rate": 0.9,
+   "no_zopa_mean_rounds_to_detection": 53.179
+  }
+ ]
+}
